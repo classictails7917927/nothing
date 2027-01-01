@@ -1,0 +1,7 @@
+{
+    "name": "truffle-player",
+    "version": "1.0.0",
+    "license": "(MIT OR Apache-2.0)",
+    "main": "ruffle.js",
+    "unpkg": "ruffle.js"
+}
